@@ -10,9 +10,28 @@
 
 **Official Unit 4 reading lists - "Coding for Collaborative App Development"**
 
-TBC.
+Essential Reading 
+Apple. (2018). App Development with Swift. Apple. 
+Apple. (2018). The Swift Programming Language. Apple. 
+Tavani, H.T. (2011) Ethics and Technology: Controversies, Questions, and Strategies for Ethical Computing. John Wiley & Sons.
+
+Further Reading  
+Moon, K. (2017). Swift 4 Programming Cookbook. Packt Publishing. 
+Hoffman, J. (2017). Mastering Swift 4, 4th Edition. Packt Publishing. 
 
 **Official Unit 6 readling lists - "Creative Practice: Computational Environments"**
+
+Essential Reading 
+Deschamps-Sonsino, A. (2018). Smarter Homes: How Technology Will Change Your Home Life. Apress.
+
+Klanten, R., Ehmann, S., Hanschke, V., & Feireiss, L. (2011). A touch of code : Interactive installations and experiences. Berlin: Die Gestalten Verlag.
+Preece, J. Sharp, H. (2015) Interaction Design: Beyond Human Computer Interaction John Wiley. 
+
+Further Reading 
+Igoe, T. (2011). Making things talk (2nd ed.). Farnham: O'Reilly.
+Kristiansen, E. and Harsløf, O. (2015) Engaging Spaces: Sites of Performance, Interaction, and Reflection. Museum Tusculanum Press.
+Merchant, G. (2013) Virtual Literacies: Interactive Spaces for Children and Young People. Routledge.
+
 
 TBC.
 
