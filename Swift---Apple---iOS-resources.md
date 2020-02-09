@@ -8,5 +8,5 @@
 ### Augmented Reality Resources
 * <https://developer.apple.com/augmented-reality/> - Apple's Augmented Reality documentaton
 * <https://developer.apple.com/documentation/realitykit/creating_3d_content_with_reality_composer/selecting_an_anchor_for_a_reality_composer_scene> - Using RealityKit to find an anchor in a scene
-* <https://github.com/codePrincess/ARStarter> - great series of proejcts for learning Swift based AR on iOS - includes a Daily Prophet AR project!
+* <https://github.com/codePrincess/ARStarter> - great series of projects for learning Swift based AR on iOS - includes a Daily Prophet AR project!
 * <https://github.com/sortofsleepy/ofxARKit> - oF addon for doing ARKit on iOS using openFrameworks.
