@@ -11,3 +11,8 @@
 * <https://developer.apple.com/documentation/realitykit/creating_3d_content_with_reality_composer/selecting_an_anchor_for_a_reality_composer_scene> - Using RealityKit to find an anchor in a scene
 * <https://github.com/codePrincess/ARStarter> - great series of projects for learning Swift based AR on iOS - includes a Daily Prophet AR project!
 * <https://github.com/sortofsleepy/ofxARKit> - oF addon for doing ARKit on iOS using openFrameworks.
+
+### Machine Learning Resources
+* <https://developer.apple.com/documentation/createml> - easy making of custom models
+* <https://github.com/apple/turicreate> - the open source back end of CreateML
+* <https://machinelearning.apple.com/> - Apple Machine Learning Journal
