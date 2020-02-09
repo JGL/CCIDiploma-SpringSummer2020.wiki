@@ -4,6 +4,7 @@
 * <https://www.apple.com/education/teaching-code/> - Apple's Teaching Code site
 * <https://mhanlon.gitbooks.io/beginner-xcode/content/en/> - Beginner Xcode Sushi Card 
 * <http://online.swiftplayground.run> - The online Swift playground lets you play around with Swift in a web browser on all manner of devices
+* <https://github.com/uraimo/Awesome-Swift-Playgrounds> - A list of the best free Playgrounds to download and use.
 
 ### Augmented Reality Resources
 * <https://developer.apple.com/augmented-reality/> - Apple's Augmented Reality documentaton
