@@ -1,3 +1,6 @@
+### Swift Tutorials
+* <https://www.youtube.com/user/iBrent/videos> - great YouTube channel found by Bea and Val.
+
 ### Swift Documentation
 * <https://docs.swift.org/swift-book/LanguageGuide/TheBasics.html> - Swift.org online documentation
 * <https://developer.apple.com/design/human-interface-guidelines/> - Apple's Human Interface Guidelines
